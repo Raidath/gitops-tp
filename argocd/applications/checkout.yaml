@@ -15,6 +15,6 @@ spec:
   syncPolicy:
     automated:
       prune: true
-      selfHeal: false      # désactivé le temps de l'exercice
+      selfHeal: true      # désactivé le temps de l'exercice
     syncOptions:
       - CreateNamespace=true
